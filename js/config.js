@@ -885,15 +885,34 @@ const APP_CONFIG = {
         <p>Dropo integrates trusted third-party SDKs that may collect data in accordance with their respective privacy policies:</p>
         <h5>Google Firebase (Google LLC):</h5>
         <p>Firebase Authentication: User account creation and management.</p>
-        <p></p>
-        <p></p>
-        <p></p>
-        <p></p>
-        <p></p>
-        <p></p>
-        <p></p>
-        <p></p>
-        <p></p>
+        <p>Cloud Firestore & Firebase Realtime Database: Live multiplayer state sync, player statistics, and leaderboard data.</p>
+        <p>Firebase Cloud Functions: Server-side anti-cheat verification and automated matchmaking.</p>
+        <p>Firebase Cloud Storage: Encrypted storage of user profile avatars.</p>
+        <p>Firebase Crashlytics: Crash reporting and diagnostics.</p>
+        <p>Firebase Remote Config: Dynamic game tuning without requiring client store updates.</p>
+        <p>Privacy Policy: [https://firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)</p>
+        <h5>Google Mobile Ads / AdMob (Google LLC):</h5>
+        <p>Used to display advertisements (banner and interstitial ads between games).</p>
+        <p>Uses Google User Messaging Platform (UMP) SDK to collect GDPR consent choices in the EEA and UK.</p>
+        <p>Privacy Policy: [https://policies.google.com/technologies/ads](https://policies.google.com/technologies/ads)</p>
+        <h5>Google Sign-In & Apple Sign-In:</h5>
+        <p>Facilitates secure, one-tap authentication.</p>
+        <p>Google Privacy: [https://policies.google.com/privacy](https://policies.google.com/privacy)</p>
+        <p>Apple Privacy: [https://www.apple.com/legal/privacy/](https://www.apple.com/legal/privacy/)</p>
+        <h4>4. Legal Basis for Processing (GDPR / EEA & UK Users)</h4>
+        <p>If you reside in the European Economic Area (EEA) or the United Kingdom, our legal basis for processing your personal data includes:</p>
+        <p>Contractual Necessity: To provide you with real-time online gameplay, matchmaking, and account services.</p>
+        <p>Legitimate Interests: To prevent fraud and cheating, maintain game security, optimize app performance, and analyze crash diagnostics.</p>
+        <p>Consent: For displaying personalized advertisements and utilizing non-essential tracking identifiers, which you can grant or withdraw at any time via the in-app consent manager or device settings.</p>
+        <p>Legal Obligation: To comply with applicable laws and regulatory requirements.</p>
+        <h4>5. California Privacy Rights (CCPA / CPRA)</h4>
+        <p>Under the California Consumer Privacy Act (CCPA) and California Privacy Rights Act (CPRA), California residents have specific rights:</p>
+        <p>Right to Know / Access: You may request details about the categories and specific pieces of personal information we have collected.</p>
+        <p>Right to Delete: You may request the deletion of personal information we have collected from you.</p>
+        <p>Right to Correct: You may request correction of inaccurate personal information.</p>
+        <p>Right to Non-Discrimination: We will not discriminate against you for exercising your privacy rights.</p>
+        <p>Do Not Sell or Share My Personal Information: Dropo does not sell your personal data for monetary consideration. Where data is shared with advertising partners (AdMob) for cross-context behavioral advertising, you may opt out via your mobile device's tracking settings (iOS: Limit Ad Tracking / ATT; Android: Opt out of Ads Personalization).</p>
+        <h4>6. Children's Privacy (COPPA & Global Standards)</h4>
         <p></p>
         <p></p>
         <p></p>
