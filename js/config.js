@@ -822,8 +822,8 @@ const APP_CONFIG = {
         <h4>9. Changes to Terms</h4>
         <p>We reserve the right to revise these Terms at any time. Your continued use of Tiltro following updates constitutes your acceptance of the new Terms.</p>
       `
-    }
-    /*{
+    },
+    {
       id: "droppo",
       name: "Droppo - Connect 4 Puzzle - Drop the win, connect the fun",
       type: "game",
@@ -844,19 +844,75 @@ const APP_CONFIG = {
       shortDescription: "Dropo - A thrilling and high-level online PvP board game from Connect 4 !",
       description: "Welcome to Dropo, the modern and dramatic upgraded version of the legendary Connect 4 (Four Glasses Chess) game! With its impressive Cyberpunk/Neon design style, combining elegant Cobalt blue and vibrant Neon red, Dropo offers you a top-notch, smooth, and challenging online intellectual battleground.",
       features: [
-        "Check it out on the App/Game",
+        "🔥 Real-Time Online PvP Matchmaking",
+        "👥 Play with Friends via 6-Digit Room Code",
+        "🏆 Global Top 100 Leaderboard & ELO Rating",
+        "🛡️ 100% Fair Play & Server Anti-Cheat",
+        "📊 Custom Profile & In-Depth Match Statistics",
+        "🎨 Stunning Visuals & Tactile Audio",
       ],
       playStoreUrl: "#",
       appStoreUrl: "#",
       screenshots: ["assets/droppo/droppo1.png", "assets/droppo/droppo2.png", "assets/droppo/droppo3.png"],
       privacyPolicy: `
-        <p>Check it out on the App/Game</p>
+        <h3>PRIVACY POLICY</h3>
+        <p>Last Updated: November 25, 2026</p>
+        <p>Effective Date: November 25, 2026</p>
+        <p>Welcome to **Dropo** ("we," "our," or "us"), operated by **ATB Tech** ("Company"). We are committed to protecting your privacy and ensuring you have a positive experience on our mobile application (the "Game" or "App").</p>
+        <p>This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you access and play **Dropo: Connect 4 Online PvP** on iOS and Android devices. Please read this Privacy Policy carefully. If you do not agree with the terms of this Privacy Policy, please do not access or play the Game.</p>
+        <h4>1. Information We Collect</h4>
+        <p>We collect information to deliver seamless real-time multiplayer gameplay, manage global leaderboards, protect against cheating, and display relevant advertisements.</p>
+        <h5>A. Information You Provide to Us</h5>
+        <p>Account Credentials: When you register through Email/Password, Google Sign-In, or Sign in with Apple, we collect your authentication credentials (such as your unique user ID, email address, and display name).</p
+        <p>Player Profile: You may choose to set a public display name, select your country/region, and upload a custom profile picture (avatar).</p>
+        <p>Support Inquiries: If you contact our support team, we may collect your email address, device details, and the content of your message to resolve your issue.</p>
+        <h5>B. Information Collected Automatically</h5>
+        <p>Gameplay & Match Data: We collect game move timestamps, column selections, game outcomes (wins, losses, draws), match duration, current rating/rank points, rematch history, and generated 6-digit room codes.</p>
+        <p>Anti-Cheat & Verification Logs: To ensure fair play, our backend services (Google Cloud Functions) validate the board state of every move and completed match. We log move coordinates and player presence to verify legitimate victories.</p>
+        <p>Device & Technical Information: We automatically collect certain device data, including device model, operating system version, system language, unique device identifiers (e.g., IDFA on iOS if authorized, Google Advertising ID / GAID on Android), IP address, and network connection status.</p>
+        <p>Crash & Performance Data: Through Firebase Crashlytics, we collect anonymous crash logs, stack traces, and app performance metrics to identify bugs and improve stability.</p>
+        <h5>C. Permissions Requested</h5>
+        <p>Photo Library / Storage ("READ_EXTERNAL_STORAGE" / Photos Permission): Requested solely when you opt to pick or upload a custom avatar for your profile. Images are compressed locally and uploaded to our secure Firebase Cloud Storage. We do not access photos beyond the specific picture you select.</p>
+        <h4>2. How We Use Your Information</h4>
+        <p>We use the information we collect for the following specific purposes:</p>
+        <p>1. Provide and Maintain the Game: Facilitate instant real-time matchmaking, friend room creation via 6-digit room codes, and synchronized turn-based board updates.</p>
+        <p>2. Leaderboard & Player Progression: Maintain the global Top 100 Leaderboard, calculate player rating (+3 win, -1 loss, 0 draw), track win rates, and display public player profiles.</p>
+        <p>3. Anti-Cheat & Fair Play: Validate winning conditions server-side, detect game manipulation or automated bots, and maintain community integrity.</p>
+        <p>4. App Optimization & Analytics: Monitor game health, diagnose crashes via Firebase Crashlytics, and remotely configure balance parameters via Firebase Remote Config.</p>
+        <p>5. Advertising: Serve banner and interstitial advertisements via Google AdMob to keep Dropo free-to-play.</p>
+        <p>6. Account Administration: Manage user authentication, password resets, and account deletion requests.</p>
+        <h4>3. Third-Party Services & Technologies</h4>
+        <p>Dropo integrates trusted third-party SDKs that may collect data in accordance with their respective privacy policies:</p>
+        <h5>Google Firebase (Google LLC):</h5>
+        <p>Firebase Authentication: User account creation and management.</p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
       `,
       termsOfService: `
         <p>Check it out on the App/Game</p>
       `
-    },
-    {
+    }
+    /*{
       id: "ticko",
       name: "Ticko - Productivity & Tools - Make every second count",
       type: "app",
