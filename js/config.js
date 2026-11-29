@@ -699,7 +699,7 @@ const APP_CONFIG = {
       id: "tiltro",
       name: "Tiltro - Ball Physics Puzzle.",
       type: "game",
-      logoUrl: "assets/icon 1024 - Tiltro.png",
+      logoUrl: "assets/icon 1024 - tiltro.png",
       logoSvg: `<svg viewBox="0 0 100 100" class="w-full h-full">
         <rect width="100" height="100" rx="22" fill="url(#wordGrad)"/>
         <defs>
