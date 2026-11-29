@@ -913,19 +913,29 @@ const APP_CONFIG = {
         <p>Right to Non-Discrimination: We will not discriminate against you for exercising your privacy rights.</p>
         <p>Do Not Sell or Share My Personal Information: Dropo does not sell your personal data for monetary consideration. Where data is shared with advertising partners (AdMob) for cross-context behavioral advertising, you may opt out via your mobile device's tracking settings (iOS: Limit Ad Tracking / ATT; Android: Opt out of Ads Personalization).</p>
         <h4>6. Children's Privacy (COPPA & Global Standards)</h4>
-        <p></p>
-        <p></p>
-        <p></p>
-        <p></p>
-        <p></p>
-        <p></p>
-        <p></p>
-        <p></p>
-        <p></p>
-        <p></p>
-        <p></p>
-        <p></p>
-        <p></p>
+        <p>Dropo is intended for general audiences and is not directed at children under the age of 13 (or under 16 in certain jurisdictions, including the EEA). We do not knowingly collect personal identifiable information from children under these ages.</p>
+        <p>If we become aware that personal information from a child under the required age has been collected without verified parental consent, we will take immediate steps to delete such data from our servers. Parents or guardians who believe their child has submitted personal data may contact us at ntanh777@gmail.com.</p>
+        <h4>7. Data Retention and Account Deletion</h4>
+        <h5>A. Data Retention</h5>
+        <p>We retain your personal data for as long as your account remains active or as needed to provide you with Game services, resolve disputes, prevent cheating, and comply with our legal obligations. Inactive guest sessions and temporary matchmaking rooms are automatically purged from our Realtime Database.</p>
+        <h5>B. Account Deletion Request</h5>
+        <p>You have the permanent right to delete your account and all associated data at any time:</p>
+        <p>Email Request You may also request deletion by emailing ntanh777@gmail.com with the subject line *"Delete My Dropo Account"* from your registered email address.</p>
+        <p>Upon deletion, your personal identifiers and custom avatar are erased from our databases and cloud storage within 30 days. Anonymous match statistics already aggregated into seasonal leaderboard totals may remain anonymized.</p>
+        <h4>8. Data Security</h4>
+        <p>We implement industry-standard technical, administrative, and physical safeguards to protect your personal information:</p>
+        <p>All network communications between Dropo clients and Firebase servers are encrypted in transit using Transport Layer Security (TLS 1.3 / SSL).</p>
+        <p>Stored data in Firestore and Realtime Database is secured with granular **Firebase Security Rules**, ensuring players can only modify their own profile data.</p>
+        <p>Profile avatars are stored in encrypted **Firebase Cloud Storage** buckets with restricted access policies.</p>
+        <p>While we strive to use commercially acceptable means to protect your personal data, no method of transmission over the internet or electronic storage is 100% secure.</p>
+        <h4>9. International Data Transfers</h4>
+        <p>Your information may be transferred to and maintained on servers located outside of your state, province, or country (including the United States), where data protection laws may differ. By playing Dropo, you consent to the transfer of information to Google Cloud infrastructure subject to appropriate standard contractual clauses and safeguards.</p>
+        <h4>10. Changes to This Privacy Policy</h4>
+        <p>We may update this Privacy Policy periodically to reflect changes in our practices or relevant laws. We will notify you of any material changes by updating the "Last Updated" date at the top of this policy and, where appropriate, displaying an in-app announcement. We encourage you to review this policy regularly.</p>
+        <h4>11. Contact Us</h4>
+        <p>If you have questions, feedback, or data privacy requests regarding this Privacy Policy, please contact our Data Protection Team at:</p>
+        <p>Team: ATB Tech</p>
+        <p>Email: ntanh777@gmail.com</p>
       `,
       termsOfService: `
         <p>Check it out on the App/Game</p>
