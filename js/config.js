@@ -938,7 +938,79 @@ const APP_CONFIG = {
         <p>Email: ntanh777@gmail.com</p>
       `,
       termsOfService: `
-        <p>Check it out on the App/Game</p>
+        <h3>TERMS OF SERVICE</h3>
+        <p>Last Updated: November 25, 2026</p>
+        <p>Effective Date: November 25, 2026</p>
+        <p>Welcome to **Dropo**! These Terms of Service ("Terms") govern your access to and use of the **Dropo: Connect 4 Online PvP** mobile application, website, and related multiplayer services (collectively, the "Game" or "Service"), developed and provided by **ATB Tech** ("we," "us," or "our").</p>
+        <p>By downloading, installing, accessing, or playing Dropo, you agree to be bound by these Terms. If you do not agree to these Terms, do not install, access, or play the Game.</p>
+        <h4>1. Eligibility & Acceptance</h4>
+        <p>1. Age Requirement: You must be at least 13 years of age (or the minimum legal age required in your country of residence, e.g., 16 in certain European jurisdictions) to access and play Dropo. If you are under the age of majority in your jurisdiction, you represent that your parent or legal guardian has reviewed and agreed to these Terms on your behalf.</p>
+        <p>2. Acceptance: By creating an account, logging in via third-party providers (Google or Apple), or playing as a Guest, you signify full acceptance of these Terms and our [Privacy Policy](PRIVACY_POLICY.md).</p>
+        <h4>2. Accounts & Access</h4>
+        <h5>A. Account Types</h5>
+        <p>Registered Accounts (Email, Google, Apple): Registering an account allows you to preserve your match history, climb the official global leaderboard, save win/loss records, and customize your player profile across devices.</p>
+        <p>Guest Mode: You may play Dropo without creating an account. However, guest gameplay statistics, leaderboard ratings, and custom settings are stored locally on your device and will be permanently lost if you clear app storage, uninstall the Game, or switch devices.</p>
+        <h5>B. Account Security</h5>
+        <p>You are solely responsible for maintaining the confidentiality of your login credentials and for all activities that occur under your account. You agree to notify us immediately of any unauthorized access or security breach at **ntanh777@gmail.com**. We are not liable for any losses arising from unauthorized access to your account.</p>
+        <h4>3. License & Intellectual Property</h4>
+        <p>1. Limited License: Subject to your compliance with these Terms, ATB Tech grants you a personal, non-exclusive, non-transferable, revocable, and limited license to download, install, and play Dropo solely for personal, non-commercial entertainment on compatible mobile devices.</p>
+        <p>2. Proprietary Rights: All rights, title, and interest in and to the Game—including game mechanics, source code, artwork, themes, user interfaces, animations, sound effects, audio tracks, logos, and trademarks—are the exclusive property of ATB Tech and its licensors.</p>
+        <p>3. Restrictions: You shall not:</p>
+        <p>* Copy, modify, decompile, reverse-engineer, or disassemble any portion of the Game;</p>
+        <p>* Rent, lease, lend, sell, redistribute, or sublicense the Game;</p>
+        <p>* Extract source code, algorithms, or API payloads from client-server network requests;</p>
+        <p>* Remove, obscure, or alter any copyright notices or proprietary trademarks.</p>
+        <h4>4. Fair Play, Anti-Cheat & Community Rules</h4>
+        <p>Dropo is built on fair, real-time competitive strategy. We uphold a zero-tolerance policy against cheating, exploitation, and toxic behavior.</p>
+        <p>Prohibited Conduct:</p>
+        <p>Hacking & Manipulation: You may not use cheats, exploits, automation software (bots), hacks, memory editors, or any unauthorized third-party software to alter game states, piece drops, turn timers, or match results.</p>
+        <p>Network & API Tampering: You may not intercept, forge, replay, or manipulate network traffic or API calls between the Game client and our Firebase backend.</p>
+        <p>Server-Side Verification Notice: Every match result and winning 4-in-a-row alignment is verified server-side through our Cloud Functions. Any attempt to report fraudulent match victories or manipulate ELO rating points will result in automatic rejection, rank reset, and immediate account ban.</p>
+        <p>Win Trading & Collusion: You may not intentionally throw matches, collude with opponents in matchmaking, or create alternate accounts to artificially inflate leaderboard standings.</p>
+        <p>Disconnection Abuse: Repeatedly abandoning ongoing matches or intentionally forcing disconnects to avoid rating penalties is strictly prohibited.</p>
+        <p>Offensive Usernames & Avatars: Your display name and uploaded avatar must not contain obscene, sexually explicit, defamatory, hateful, racially discriminatory, harassing, or illegal content.</p>
+        <p>Enforcement: ATB Tech reserves the right, at its sole discretion, to issue warnings, wipe leaderboard ratings, temporarily suspend, or permanently terminate accounts found violating our Fair Play rules without prior notice or compensation.</p>
+        <h4>5. User-Generated Content & Avatars</h4>
+        <p>1. Avatar Uploads: When you upload an avatar image, you grant ATB Tech a worldwide, royalty-free, non-exclusive license to host, display, and process that image solely for representing your profile within the Game.</p>
+        <p>2. Content Representation: You represent and warrant that you own or possess the necessary rights and permissions to use any image you upload as your avatar, and that such content does not infringe the intellectual property or privacy rights of any third party.</p>
+        <p>3. Right to Remove: We reserve the right, without obligation, to screen, reject, or remove any user avatar or display name that violates these Terms.</p>
+        <h4>6. Leaderboards, Ratings & Virtual Systems</h4>
+        <p>1. Rating Calculation: Leaderboard points (+3 for win, -1 for loss, 0 for draw) and ranks are game design mechanics designed solely for fun and player progression.</p>
+        <p>2. No Monetary Value: Leaderboard rankings, points, badges, and records carry no monetary, cash, or real-world value and cannot be exchanged, transferred, or redeemed for cash or physical items.</p>
+        <p>3. Season Resets & Adjustments: We reserve the right to reset, calibrate, or adjust leaderboard standings periodically (e.g., at the end of competitive seasons or following anti-cheat audit sweeps).</p>
+        <h4>7. Advertisements & Third-Party Links</h4>
+        <p>1. Free-to-Play Model: Dropo is provided free of charge and is supported by in-game advertisements served by third-party ad networks (such as Google AdMob).</p>
+        <p>2. Third-Party Content: Advertisements may contain links to third-party apps, products, or websites. We do not endorse, guarantee, or assume responsibility for the content, privacy practices, or goods and services offered by third-party advertisers.</p>
+        <p>8. Service Availability & Updates</p>
+        <p>1. Service Changes: We continuously improve Dropo. We may update, patch, modify, or discontinue features, game modes, or assets at any time without prior notice.</p>
+        <p>2. Maintenance & Downtime: We do not guarantee that the Game or its multiplayer servers will always be available, uninterrupted, error-free, or compatible with every device. Temporary downtime may occur for maintenance, upgrades, or technical emergencies.</p>
+        <p>3. Mandatory Updates: We may require you to download and install updates to continue playing Dropo, particularly when backend protocol or anti-cheat updates are deployed.</p>
+        <h4>9. Termination of Service</h4>
+        <p>1. Termination by You: You may terminate these Terms at any time by deleting your account via in-app settings and removing the App from your device.</p>
+        <p>2. Termination by Us: We may suspend, revoke, or terminate your account and access to the Game at our sole discretion, without liability, if you violate these Terms, engage in fraudulent behavior, or if we decide to discontinue operating the Game.</p>
+        <p>3. Survival: All provisions of these Terms which by their nature should survive termination shall survive (including intellectual property rights, warranty disclaimers, indemnity, and limitations of liability).</p>
+        <h4>10. Disclaimer of Warranties</h4>
+        <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE GAME AND ALL SERVICES ARE PROVIDED ON AN **"AS IS"** AND **"AS AVAILABLE"** BASIS, WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE. </p>
+        <p>ATB TECH EXPRESSLY DISCLAIMS ALL WARRANTIES, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE SERVICE WILL BE UNINTERRUPTED, TIMELY, SECURE, ACCURATE, OR ERROR-FREE, OR THAT DEFECTS WILL BE CORRECTED.</p>
+        <h4>11. Limitation of Liability</h4>
+        <p>TO THE FULLEST EXTENT PERMITTED BY LAW, IN NO EVENT SHALL ATB TECH, ITS DIRECTORS, EMPLOYEES, PARTNERS, OR AGENTS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES (INCLUDING LOSS OF PROFITS, DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES) RESULTING FROM:</p>
+        <p>* YOUR ACCESS TO, USE OF, OR INABILITY TO ACCESS OR USE THE GAME;</p>
+        <p>* ANY CONDUCT OR CONTENT OF ANY THIRD PARTY OR OPPONENT IN THE GAME;</p>
+        <p>* ANY TECHNICAL GLITCHES, LATENCY, SERVER DISCONNECTIONS, OR UNINTENDED MATCH TERMINATIONS;</p>
+        <p>* UNAUTHORIZED ACCESS, USE, OR ALTERATION OF YOUR TRANSMISSIONS OR DATA.</p>
+        <p>IN NO EVENT SHALL ATB TECH’S TOTAL AGGREGATE LIABILITY EXCEED THE AMOUNT PAID BY YOU TO ATB TECH IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM, OR FIFTY US DOLLARS (US $50.00), WHICHEVER IS LESS.</p>
+        <h4>12. Indemnification</h4>
+        <p>You agree to defend, indemnify, and hold harmless ATB Tech and its officers, directors, employees, and agents from and against any claims, liabilities, damages, losses, and expenses (including reasonable attorneys' fees) arising out of or in any way connected with your breach of these Terms, your misuse of the Game, or your violation of any law or third-party right.</p>
+        <h4>13. Dispute Resolution & Governing Law</h4>
+        <p>1. Governing Law: These Terms shall be governed by and construed in accordance with the laws of the jurisdiction where ATB Tech is established, without regard to its conflict of law principles.</p>
+        <p>2. Informal Resolution: Before filing any claim, you agree to contact us at **ntanh777@gmail.com** to attempt to resolve the dispute informally for at least thirty (30) days.</p>
+        <p>3. Dispute Forum: Any formal dispute or claim that cannot be resolved informally shall be submitted to the competent courts of the applicable jurisdiction, or resolved through binding individual arbitration where permitted by law. You agree to resolve any dispute on an individual basis and waive any right to bring a class action or representative proceeding.</p>
+        <h4>14. Changes to Terms</h4>
+        <p>We reserve the right to amend or update these Terms at any time. When updates are published, we will revise the "Last Updated" date at the top of this document. Your continued use of the Game following the posting of revised Terms constitutes your acceptance of the changes.</p>
+        <h4>15. Contact Us</h4>
+        <p>If you have any questions, concerns, or legal inquiries regarding these Terms of Service, please contact us:</p>
+        <p>Team: ATB Tech</p>
+        <p>Email: ntanh777@gmail.com</p>
       `
     }
     /*{
