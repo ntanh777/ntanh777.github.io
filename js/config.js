@@ -723,7 +723,7 @@ const APP_CONFIG = {
       ],
       playStoreUrl: "#",
       appStoreUrl: "#",
-      screenshots: ["assets/tiltro/tiltro.png", "assets/tiltro/tiltro1.png", "assets/tiltro/tiltro2.png", "assets/tiltro/tiltro3.png", "assets/tiltro/tiltro4.png"],
+      screenshots: ["assets/tiltro/tiltro.png", "assets/tiltro/tiltro1.png", "assets/tiltro/tiltro2.png", "assets/tiltro/tiltro3.png", "assets/tiltro/tiltro4.png", "assets/tiltro/tiltro5.png", "assets/tiltro/tiltro6.png", "assets/tiltro/tiltro7.png"],
       privacyPolicy: `
         <h3>PRIVACY POLICY</h3>
         <p>Last updated: October 15, 2026</p>
