@@ -853,7 +853,7 @@ const APP_CONFIG = {
       ],
       playStoreUrl: "#",
       appStoreUrl: "#",
-      screenshots: ["assets/droppo/droppo1.png", "assets/droppo/droppo2.png", "assets/droppo/droppo3.png"],
+      screenshots: ["assets/droppo/droppo1.png", "assets/droppo/droppo2.png", "assets/droppo/droppo3.png", "assets/droppo/droppo4.png", "assets/droppo/droppo5.png", "assets/droppo/droppo6.png", "assets/droppo/droppo7.png"],
       privacyPolicy: `
         <h3>PRIVACY POLICY</h3>
         <p>Last Updated: November 25, 2026</p>
