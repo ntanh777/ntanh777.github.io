@@ -824,8 +824,8 @@ const APP_CONFIG = {
       `
     },
     {
-      id: "droppo",
-      name: "Droppo - Connect 4 Puzzle - Drop the win, connect the fun",
+      id: "dropo",
+      name: "Dropo - Connect 4 Puzzle - Drop the win, connect the fun",
       type: "game",
       logoUrl: "assets/icon 1024 - droppo.png",
       logoSvg: `<svg viewBox="0 0 100 100" class="w-full h-full">
@@ -853,7 +853,7 @@ const APP_CONFIG = {
       ],
       playStoreUrl: "#",
       appStoreUrl: "#",
-      screenshots: ["assets/droppo/droppo1.png", "assets/droppo/droppo2.png", "assets/droppo/droppo3.png", "assets/droppo/droppo4.png", "assets/droppo/droppo5.png", "assets/droppo/droppo6.png", "assets/droppo/droppo7.png"],
+      screenshots: ["assets/dropo/dropo1.png", "assets/dropo/dropo2.png", "assets/dropo/dropo3.png", "assets/dropo/dropo4.png", "assets/dropo/dropo5.png", "assets/dropo/dropo6.png", "assets/dropo/dropo7.png"],
       privacyPolicy: `
         <h3>PRIVACY POLICY</h3>
         <p>Last Updated: November 25, 2026</p>
